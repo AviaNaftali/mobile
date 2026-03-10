@@ -59,4 +59,10 @@
         android:label="Edit Profile"
         tools:layout="@layout/fragment_edit_profile" />
 
+    <fragment
+        android:id="@+id/placeDetailsFragment"
+        android:name="com.example.mobileproject.PlaceDetailsFragment"
+        android:label="Details"
+        tools:layout="@layout/fragment_place_details" />
+
 </navigation>
