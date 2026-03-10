@@ -109,10 +109,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
+                android:lineSpacingExtra="4dp"
                 android:text="A cozy corner café with the best homemade pastries and artisan coffee in town. Perfect for working or just relaxing with a book. The atmosphere is very welcoming and the staff is friendly."
                 android:textColor="@color/black"
-                android:textSize="16sp"
-                android:lineSpacingExtra="4dp" />
+                android:textSize="16sp" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

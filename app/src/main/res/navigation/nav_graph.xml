@@ -25,6 +25,11 @@
         android:name="com.example.mobileproject.SignupFragment"
         android:label="Signup"
         tools:layout="@layout/fragment_signup">
+        <action
+            android:id="@+id/action_signupFragment_to_feedFragment"
+            app:destination="@id/feedFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
     </fragment>
 
     <fragment
@@ -35,6 +40,9 @@
         <action
             android:id="@+id/action_feedFragment_to_addPostFragment"
             app:destination="@id/addPostFragment" />
+        <action
+            android:id="@+id/action_feedFragment_to_placeDetailsFragment"
+            app:destination="@id/placeDetailsFragment" />
     </fragment>
 
     <fragment
@@ -42,6 +50,12 @@
         android:name="com.example.mobileproject.AddPostFragment"
         android:label="Add Post"
         tools:layout="@layout/fragment_add_post" />
+
+    <fragment
+        android:id="@+id/myPlacesFragment"
+        android:name="com.example.mobileproject.MyPlacesFragment"
+        android:label="My Places"
+        tools:layout="@layout/fragment_my_places" />
 
     <fragment
         android:id="@+id/profileFragment"
