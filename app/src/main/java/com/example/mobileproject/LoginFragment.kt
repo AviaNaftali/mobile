@@ -31,7 +31,7 @@ class LoginFragment : Fragment() {
         }
 
         binding.signupRedirectText.setOnClickListener {
-            // findNavController().navigate(R.id.action_loginFragment_to_signupFragment)
+            findNavController().navigate(R.id.action_loginFragment_to_signupFragment)
         }
     }
 
