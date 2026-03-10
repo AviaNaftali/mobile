@@ -27,7 +27,7 @@ class LoginFragment : Fragment() {
 
         binding.loginButton.setOnClickListener {
             // Placeholder for login logic
-            // findNavController().navigate(R.id.action_loginFragment_to_feedFragment)
+            findNavController().navigate(R.id.action_loginFragment_to_feedFragment)
         }
 
         binding.signupRedirectText.setOnClickListener {
