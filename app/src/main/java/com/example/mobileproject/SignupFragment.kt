@@ -1,4 +1,4 @@
-package com.example.mobiledevproject
+package com.example.mobileproject
 
 import android.os.Bundle
 import android.view.LayoutInflater
