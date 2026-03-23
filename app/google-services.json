@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938132036980",
+    "project_id": "mobile-a5409",
+    "storage_bucket": "mobile-a5409.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938132036980:android:60e0efcb6aa1efaf836021",
+        "android_client_info": {
+          "package_name": "com.example.mobileproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8pp7zJYJBi7MxNKw06NoyeSQjVCa4vB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
